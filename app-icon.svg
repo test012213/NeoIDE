@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#3d2c22"/>
+      <stop offset="0.55" stop-color="#241b16"/>
+      <stop offset="1" stop-color="#140f0c"/>
+    </linearGradient>
+    <radialGradient id="ember" cx="0.5" cy="1.02" r="0.78">
+      <stop offset="0" stop-color="#ff8f45" stop-opacity="0.62"/>
+      <stop offset="0.42" stop-color="#f2b45f" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#f2b45f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4ad"/>
+      <stop offset="0.5" stop-color="#f7bb63"/>
+      <stop offset="1" stop-color="#ee8a43"/>
+    </linearGradient>
+    <linearGradient id="caret" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff6de"/>
+      <stop offset="1" stop-color="#ffc874"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1dc" stop-opacity="0.42"/>
+      <stop offset="0.25" stop-color="#fff1dc" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#fff1dc" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="halo" x="-100%" y="-50%" width="300%" height="200%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <clipPath id="clip">
+      <rect x="64" y="64" width="896" height="896" rx="216"/>
+    </clipPath>
+  </defs>
+
+  <!-- tile -->
+  <rect x="64" y="64" width="896" height="896" rx="216" fill="url(#tile)"/>
+  <g clip-path="url(#clip)">
+    <rect x="64" y="64" width="896" height="896" fill="url(#ember)"/>
+    <!-- faint lines of code -->
+    <g opacity="0.5">
+      <rect x="176" y="172" width="104" height="24" rx="12" fill="#caa6e6" opacity="0.55"/>
+      <rect x="296" y="172" width="176" height="24" rx="12" fill="#f5c46c" opacity="0.45"/>
+      <rect x="488" y="172" width="64" height="24" rx="12" fill="#a99684" opacity="0.4"/>
+      <rect x="232" y="220" width="88" height="24" rx="12" fill="#ee979c" opacity="0.5"/>
+      <rect x="336" y="220" width="232" height="24" rx="12" fill="#b8d08c" opacity="0.42"/>
+    </g>
+  </g>
+  <rect x="66" y="66" width="892" height="892" rx="214" fill="none" stroke="url(#rim)" stroke-width="4"/>
+
+  <!-- glyph shadow -->
+  <g opacity="0.55" transform="translate(0 26)" filter="url(#soft)">
+    <path d="M318 724 V336 L626 724" fill="none" stroke="#000" stroke-width="112" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="664" y="292" width="92" height="444" rx="46" fill="#000"/>
+  </g>
+  <!-- caret glow -->
+  <rect x="664" y="292" width="92" height="444" rx="46" fill="#ffb35c" opacity="0.75" filter="url(#halo)"/>
+  <!-- the N, finished by a text caret -->
+  <path d="M318 724 V336 L626 724" fill="none" stroke="url(#glyph)" stroke-width="112" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="664" y="292" width="92" height="444" rx="46" fill="url(#caret)"/>
+</svg>

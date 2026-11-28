@@ -1,0 +1,100 @@
+/*
+  NeoIDE design tokens.
+
+  The window frame sits on the Windows 11 Mica material, tinted warm. The
+  sidebar, editor and panel are soft, rounded "islands" of warm charcoal set
+  into it. Depth comes from a 1px edge and a faint top highlight, never heavy
+  shadows. Honey is the one interactive accent; the rest of the warmth comes
+  from the palette itself (cream text, cocoa surfaces, syntax colours).
+*/
+
+:root {
+  /* Type */
+  --font-ui: "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  --fs-meta: 0.75rem;     /* 12px: status bar, kbd, badges */
+  --fs-ui: 0.875rem;      /* 14px: Windows 11 body size — trees, tabs, menus */
+  --fs-body: 1rem;        /* 16px: dialogs, welcome copy */
+  --fs-h3: 1.2rem;
+  --fs-h2: 1.44rem;
+  --fs-h1: 2.074rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  --lh-tight: 1.2;
+  --lh-ui: 1.45;
+  --lh-body: 1.55;
+
+  /* 4pt spacing rhythm */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-12: 48px;
+
+  /* Soft radii, stepped by hierarchy: islands > overlays > controls */
+  --r-sheet: 14px;
+  --r-overlay: 12px;
+  --r-control: 8px;
+  --r-small: 6px;
+
+  /* Chrome geometry */
+  --titlebar-h: 44px;
+  --statusbar-h: 28px;
+  --activity-w: 56px;
+  --gap: 8px;
+  --row-h: 30px;
+  --tab-h: 42px;
+
+  /* Motion */
+  --t-fast: 120ms;
+  --t-base: 180ms;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/*
+  Hearth, as the first-paint fallback. At runtime every theme (presets and
+  your own colours) is applied as inline variables from presets.ts chromeVars().
+*/
+:root {
+  color-scheme: dark;
+  --chrome: #191512;
+  --chrome-mica: rgba(26, 21, 17, 0.66);
+  --sheet: #221d1a;
+  --sheet-2: #2b2521;
+  --sheet-3: #342d28;
+  --hover: rgba(255, 236, 214, 0.06);
+  --press: rgba(255, 236, 214, 0.1);
+  --border: rgba(245, 225, 200, 0.09);
+  --border-strong: rgba(245, 225, 200, 0.16);
+  --edge-light: inset 0 1px 0 rgba(255, 240, 220, 0.05);
+  --overlay-shadow: 0 18px 44px rgba(8, 4, 2, 0.45), 0 2px 8px rgba(8, 4, 2, 0.28);
+  --scrim: rgba(12, 8, 5, 0.45);
+
+  --text: #eedfcb;
+  --text-2: #c4b39e;
+  --text-3: #9c8b78;
+
+  --accent: #f2b45f;
+  --accent-text: #2a1c0c;
+  --accent-soft: rgba(242, 180, 95, 0.14);
+  --accent-line: rgba(242, 180, 95, 0.55);
+  --selection: rgba(242, 180, 95, 0.13);
+
+  --ok: #b8d08c;
+  --info: #8fc8da;
+  --warn: #f4a878;
+  --danger: #ef8a86;
+  --tint-rose: #ee979c;
+  --tint-lilac: #caa6e6;
+
+  --scrollbar: rgba(245, 225, 200, 0.12);
+  --scrollbar-hover: rgba(245, 225, 200, 0.22);
+}
